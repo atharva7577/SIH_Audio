@@ -1,0 +1,27 @@
+Flask==3.0.3
+python-dotenv==1.0.1
+
+torch>=2.2.0
+torchaudio>=2.2.0
+numpy==1.26.4
+librosa==0.10.1
+soundfile==0.12.1
+pydub==0.25.1
+
+faster-whisper==1.0.3
+resemblyzer==0.1.3
+spectralcluster==0.2.4
+torchlibrosa==0.1.0
+
+transformers==4.44.2
+datasets==2.21.0
+peft==0.12.0
+bitsandbytes==0.43.3
+accelerate==0.34.2
+sentencepiece==0.2.0
+tiktoken==0.7.0
+
+
+webrtcvad-wheels==2.0.14
+# (optional) avoid the old typing backport on modern Python
+typing==3.7.4.3; python_version < "3.8"

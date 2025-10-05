@@ -1,0 +1,76 @@
+# ==========================
+# Python / Flask
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.log
+
+# Virtual environment
+venv/
+.env/
+.env.bak/
+.venv/
+
+# Flask instance / secrets
+instance/
+*.env
+
+# ==========================
+# Torch / ML
+# ==========================
+# Torch Hub cache (models like Silero, PANNs)
+~/.cache/torch/
+.cache/
+torch_cache/
+panns_data/
+checkpoints/
+checkpoints_*/
+*.pth
+*.pt
+
+# Hugging Face / transformers cache
+~/.cache/huggingface/
+huggingface/
+transformers_cache/
+
+# ==========================
+# Audio & intermediate data
+# ==========================
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+
+# Raw / processed folders in your pipeline
+data/
+raw_audio/
+processed_audio/
+features/
+tmp/
+tmp_*/
+
+# ==========================
+# OS / Editor cruft
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# VSCode / JetBrains
+.vscode/
+.idea/
+
+# ==========================
+# Build / Dist
+# ==========================
+build/
+dist/
+*.egg-info/
