@@ -1,12 +1,13 @@
-// src/pages/Home.js
-import React from "react";
+import PrismBackground from "../components/prism.js";
 
 const Home = () => {
   return (
-    <section id="home" style={{ padding: "50px" }}>
-      <h1>Welcome to My Website</h1>
-      <p>This is the home page of my React website. Start adding content and components here!</p>
-    </section>
+    <PrismBackground>
+      <div style={{ textAlign: "center", color: "white", paddingTop: "100px" }}>
+        <h1 style={{ fontSize: "3rem" }}>🌈 Prism Background Working!</h1>
+        <p>Animated gradient should be visible.</p>
+      </div>
+    </PrismBackground>
   );
 };
 
