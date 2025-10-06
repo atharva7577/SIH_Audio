@@ -1,6 +1,6 @@
-<<<<<<< HEAD
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
+# ==========================
+# React / Frontend
+# ==========================
 # dependencies
 /node_modules
 /.pnp
@@ -8,9 +8,6 @@
 
 # testing
 /coverage
-
-# production
-/build
 
 # misc
 .DS_Store
@@ -22,11 +19,11 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-=======
+
 # ==========================
 # Python / Flask
 # ==========================
-__pycache__/
+_pycache_/
 *.py[cod]
 *.pyo
 *.pyd
@@ -43,10 +40,7 @@ venv/
 instance/
 *.env
 
-# ==========================
 # Torch / ML
-# ==========================
-# Torch Hub cache (models like Silero, PANNs)
 ~/.cache/torch/
 .cache/
 torch_cache/
@@ -61,16 +55,12 @@ checkpoints_*/
 huggingface/
 transformers_cache/
 
-# ==========================
 # Audio & intermediate data
-# ==========================
 *.wav
 *.mp3
 *.flac
 *.m4a
 *.ogg
-
-# Raw / processed folders in your pipeline
 data/
 raw_audio/
 processed_audio/
@@ -78,9 +68,7 @@ features/
 tmp/
 tmp_*/
 
-# ==========================
 # OS / Editor cruft
-# ==========================
 .DS_Store
 Thumbs.db
 desktop.ini
@@ -93,10 +81,7 @@ desktop.ini
 .vscode/
 .idea/
 
-# ==========================
 # Build / Dist
-# ==========================
 build/
 dist/
 *.egg-info/
->>>>>>> e476922c7faa51bbcc754fa1b3b5a63da249bbc5
